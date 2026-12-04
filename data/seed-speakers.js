@@ -107,5 +107,122 @@ export default [
     },
     createdAt: 1795046400000,
     updatedAt: 1795046400000
+  },
+  {
+    id: 'seed-speaker-3',
+    name: 'Speaker 3 (name to confirm)',
+    role: 'Leads sales for a generative AI creative-automation platform; former founder of VR and data analytics companies',
+    org: '',
+    date: '2026-12-04',
+    time: '',
+    topic: 'Networking that gets you remembered, building a career and a business in Singapore and Southeast Asia, and lessons from 15 years as an entrepreneur.',
+    link: '',
+    status: 'done',
+    research: [
+      { id: 'r-s3-01', kind: 'source', link: '', text: 'Book they recommended: "Never Eat Alone" by Keith Ferrazzi, about building relationships and a network. It helped them find people who became partners and customers.' },
+      { id: 'r-s3-02', kind: 'background', link: '', text: "Xerox's business model (their example): companies don't buy the machines, they pay a subscription and are charged per page printed. Boring-looking businesses can make a lot of money." },
+      { id: 'r-s3-03', kind: 'background', link: 'https://www.mom.gov.sg/passes-and-permits/employment-pass', text: "Foreigners working in Singapore need a work pass with a minimum qualifying salary that rises with age and is higher in financial services. Check the Ministry of Manpower's current figures; the numbers in the transcript were unclear." },
+      { id: 'r-s3-04', kind: 'background', link: '', text: 'Copycat model (their example): Rocket Internet copied business models that worked in the US, launched them in new markets before the big players arrived, and sold them, for example Lazada to Alibaba.' },
+      { id: 'r-s3-05', kind: 'idea', link: '', text: 'Their tip: target AI companies with a Singapore hub, but expect huge competition (an Anthropic job post in Singapore reportedly drew 500 to 700 applications in the first hour). A referral from someone who remembers you is the easiest way in.' }
+    ],
+    questions: [
+      {
+        id: 'q-s3-01',
+        text: 'Coming from Russia, how did you navigate relationship-building in Asia, where business is all about relationships?',
+        star: false,
+        asked: true,
+        answer: "Russian business culture is also about long-term relationships, so it came naturally. In Malaysia and Indonesia, relationships built over dinners and social events are stronger than a contract. Because they kept good relationships, they were paid on 100+ projects with very few problems. Living in Singapore for 15 years also shows commitment to the region, which builds credibility, and understanding Chinese business culture helps across the region."
+      },
+      {
+        id: 'q-s3-02',
+        text: 'Going into a business nobody else is looking at means an unproven market, and later competitors flood in. How do you handle those two risks?',
+        star: true,
+        asked: true,
+        answer: "Use Singapore's position: watch what is already working in the US and Europe (they followed festivals like SXSW for virtual reality) and bring it here 6 to 12 months before everyone else. You don't have to invent from scratch; copy, adapt and execute well, like Rocket Internet did. Before building, test the idea with your network and ask for a small paid pilot (around $3,000 to $5,000) to see if people will really pay."
+      },
+      {
+        id: 'q-s3-03',
+        text: 'Big corporations are slow to pay. Should a startup start with smaller clients first to avoid cash-flow problems?',
+        star: false,
+        asked: true,
+        answer: "Selling a $5,000, $10,000 or $50,000 project takes about the same amount of paperwork. Start with smaller companies, local businesses and people you like working with. With big companies, vendor registration alone can take 1 to 6 months before payment terms even start. Build trusted relationships with everyone, including procurement, so you get paid faster."
+      },
+      {
+        id: 'q-s3-04',
+        text: 'Why is Dubai good for a holiday but not for living?',
+        star: false,
+        asked: true,
+        answer: "Two reasons in their experience: many scammers, because the bar to move there is low, and wages for entry-level roles are pushed down because employers can hire from much larger nearby labour markets. Unless a big international company sends you there, they think it is harder than Singapore. Abu Dhabi might be a better option."
+      },
+      {
+        id: 'q-s3-05',
+        text: 'What was your biggest networking mistake early in your career?',
+        star: false,
+        asked: true,
+        answer: "Only going to events where they already knew someone, or bringing a friend along and then just talking to that friend. The best approach is to organise your own events, such as a business breakfast or dinner for about 10 selected guests, which gives you more personal connections and more control. Also prepare a short pitch about yourself; \"I'm a student\" isn't enough."
+      },
+      {
+        id: 'q-s3-06',
+        text: 'Should I start in a bigger market instead of Singapore?',
+        star: false,
+        asked: true,
+        answer: "Consider Malaysia as a base: costs (rent, food, salaries) are roughly three times lower, it has about 35 million people, and a product certified there can more easily reach Indonesia because the languages are similar. Johor is close enough to drive to Singapore for meetings. Other cities may have smaller professional communities, so you could feel isolated."
+      },
+      {
+        id: 'q-s3-07',
+        text: 'How can a smaller company compete with big networks that are building their own AI platforms?',
+        star: false,
+        asked: true,
+        answer: "Stay focused on a niche. Big companies won't enter a market that is too small to be worth it for them. Their example was Shimano, which dominates bicycle parts because the market is too small for bigger companies to bother with."
+      }
+    ],
+    notes: "The speaker has run sessions for startups, founders and entrepreneurs, and this was their third session with the class. Born in Russia, they have lived in Singapore for 15 years, worked at Microsoft, built and sold a virtual reality business, ran a data analytics startup, and now lead sales for a generative AI platform that helps brands scale their advertising creative.\n\nNetworking: who gets the attention at an event\n- Their rough split: the speakers get about 60% of the attention, the organisers and moderators about 30%, and the people who ask questions get the rest.\n- Students rarely have enough experience to be speakers yet, but becoming an organiser or moderator is easy: invite someone interesting (for example from the French business community in Singapore) with an angle that's good for them.\n- Asking a good question is the most underused strategy. They learned it from a very well-connected mentor who runs a business club in Dubai.\n\nHow to ask a question so people remember you\n- First introduce yourself in about 10 seconds: your name, what you study or do, relevant experience, and what you're working on. Then ask. This presents you to the whole room, so people can come to you afterwards.\n- Afterwards, don't line up the moment the speaker finishes, because they may be rushing. Follow up personally later, share something useful (for example an article or a book) and connect on LinkedIn.\n- At every event they meet hundreds of people but only remember about five: the ones who asked smart questions, explained their idea and understood the etiquette. They don't think AI will replace personal connection.\n- Sit in the front row at events. Speakers see you, and it's an easy way to start a connection.\n- The lecturer added that the guest speakers (brand managers, directors, C-suite) often look for interns and ask who stood out, so being remembered matters.\n\nTheir story\n- Grew up in a military family in a city in Russia known for tigers.\n- Got into Microsoft through a competition with 100+ candidates where usually only one is hired. They stood out by connecting with people and asking good questions. In a forecasting task their number was far off, but the interviewers cared about how they thought, not the exact figure.\n- Changed jobs five times in five years and raised their salary five times, because each move came with a raise of around 50%.\n- Had offers from Microsoft and Xerox before leaving Russia. Came to Singapore planning to stay six months and has stayed 15 years.\n- Worked in high-performance computing, selling very expensive workstations. Lesson: always look at what the product is used for (for example a medical school using workstations for vaccine research), not just the machine.\n- Saw a virtual reality system costing about half a million dollars when a headset cost about $2,000, and started a VR company. It grew from 1 to 10 to 100 customers in about 10 years. The first project took nine months and was partly a disaster (they practically lived at the production site), but it ended as a success.\n- Made a low-budget VR film that was shortlisted at a Hollywood film festival alongside a much more expensive project by a famous VR pioneer. The recognition helped with media coverage and investment.\n- After 10 years, sold the VR business to an agency.\n- Then co-founded a data analytics startup with a computer science PhD: harvesting social media data (tens of thousands of posts) to show brands what audiences think and feel and which message or video works. It was selected for a Singapore government programme that co-funds up to about 70% of a client's project, a big advantage in sales, and for an Asia-Pacific accelerator.\n- About six or seven months ago they were recruited to lead sales at a generative AI creative-automation company. They are measured on meetings, dinners and deals, and build their regional network on every trip.\n\nSingapore and the region\n- Singapore is their favourite base: low taxes, safety, high-quality people and an unmatched community. Paying to live here is paying for access to great people.\n- Getting a job as a foreigner is harder than 10 to 15 years ago (work pass salary requirements, hiring ratios), so don't compare yourself with older stories, and don't get discouraged.\n- Their views on other hubs: Dubai is good to visit but has many scammers and low wages for junior roles; Hong Kong is becoming more China-facing and Chinese language matters more; Europe faces high taxes and instability.\n- Malaysia is a smart base for a startup: roughly three times cheaper, 35 million people, a gateway to Indonesia, and Johor is a short drive from Singapore.\n\nLessons for starting a business\n- Cash flow kills startups. Big corporations can take 1 to 6 months just to register you as a vendor, then months more to pay. Start with smaller clients and build relationships with procurement and finance.\n- You don't have to invent something new. Watch what works in the US, Europe or China and bring it to Singapore 6 to 12 months early.\n- Test ideas with your network first, and ask for a small paid pilot to prove people will pay.\n- Find a niche that big companies won't bother entering.\n\nAI and careers\n- Their current platform turns one ad into thousands of versions with different prices, languages and markets. For example, a snack brand can need around 2,000 assets. Work that once needed 100 people in a studio can now be done by a handful.\n- A friend's company in Europe has 50 employees; theirs has five in Singapore with similar revenue. Being an efficient \"asset\" who uses these tools matters more than ever.\n- The hottest AI companies (such as Anthropic and ElevenLabs) have hubs in Singapore, but competition for those jobs is intense, so referrals and connections are the realistic way in. Many senior people who lost jobs found new ones through connections, not applications.\n\nNote: this summary comes from an automatic transcript that was hard to read in places. The speaker's name wasn't clear, and some company names and numbers are best guesses. Double-check before quoting.",
+    takeaways: [
+      { id: 'tk-s3-01', text: 'At events, speakers get about 60% of the attention, organisers and moderators about 30%, and question-askers the rest. Students can easily become organisers or moderators, and anyone can ask a good question.' },
+      { id: 'tk-s3-02', text: 'Introduce yourself in about 10 seconds before your question: name, what you do or study, relevant experience and what you are working on. You are presenting yourself to the whole room.' },
+      { id: 'tk-s3-03', text: "Don't line up the moment a speaker finishes. Follow up personally later, share something useful, and connect on LinkedIn." },
+      { id: 'tk-s3-04', text: 'Speakers remember only a handful of people: those who ask smart questions, explain their idea and know the etiquette. Personal connection is something AI will not replace.' },
+      { id: 'tk-s3-05', text: "Don't stick with the friend you came with, and go beyond events where you already know people. Organising your own small event (a breakfast or dinner for about 10 people) builds stronger connections." },
+      { id: 'tk-s3-06', text: 'Look at what a product is used for, not just the product. Selling expensive workstations made sense once they focused on uses like vaccine research.' },
+      { id: 'tk-s3-07', text: 'Recruiters care how you think more than whether you get the exact answer. Their Microsoft forecast was far off, and they were still hired.' },
+      { id: 'tk-s3-08', text: 'Cash flow is the biggest danger for a startup. Big companies can take months to register and pay you, so start with smaller clients and build relationships with procurement.' },
+      { id: 'tk-s3-09', text: "You don't need a brand-new idea. Spot what works in the US, Europe or China and bring it to Singapore 6 to 12 months early, then validate it with a small paid pilot." },
+      { id: 'tk-s3-10', text: 'Find a niche big companies will not bother entering, like Shimano in bicycle parts.' },
+      { id: 'tk-s3-11', text: 'Singapore is a strong base (low taxes, safety, great people), and Malaysia is a cheaper base with access to Indonesia. Getting a job as a foreigner is harder now, so build connections and referrals.' },
+      { id: 'tk-s3-12', text: 'AI creative tools let a handful of people do work that once took a studio of 100. Being efficient with these tools makes you an asset to a company.' }
+    ],
+    cards: [
+      { id: 'c-s3-01', front: 'How does attention split at an event, in their view?', back: 'Speakers about 60%, organisers and moderators about 30%, people who ask questions the rest.' },
+      { id: 'c-s3-02', front: 'What should you say before asking a speaker a question?', back: 'A 10-second introduction: your name, what you study or do, relevant experience and what you are working on.' },
+      { id: 'c-s3-03', front: 'What should you do after the talk instead of lining up straight away?', back: 'Follow up personally later, share something useful (an article or book) and connect on LinkedIn.' },
+      { id: 'c-s3-04', front: 'Which book did they recommend for networking?', back: '"Never Eat Alone" by Keith Ferrazzi.' },
+      { id: 'c-s3-05', front: 'Where should you sit at an event, and why?', back: 'In the front row, so the speakers see you and you can start a connection.' },
+      { id: 'c-s3-06', front: 'What was their biggest early networking mistake?', back: 'Only going to events where they knew someone, or bringing a friend and talking only to them.' },
+      { id: 'c-s3-07', front: "How does Xerox make money, in their example?", back: 'Customers pay a subscription and are charged per page printed, instead of buying the machines.' },
+      { id: 'c-s3-08', front: 'How many times did they change jobs in five years, and why?', back: 'Five times, raising their salary five times, because each move brought a raise of around 50%.' },
+      { id: 'c-s3-09', front: 'Why did their first VR project nearly fail?', back: 'It took nine months and was partly a disaster; they practically lived at the production site. It still ended as a success.' },
+      { id: 'c-s3-10', front: 'What is the biggest risk when a startup sells to big corporations?', back: 'Cash flow: vendor registration can take 1 to 6 months, then payment can take many more.' },
+      { id: 'c-s3-11', front: 'How should you test a startup idea before building it?', back: 'Pitch it to your network and ask for a small paid pilot (around $3,000 to $5,000).' },
+      { id: 'c-s3-12', front: 'What is the "copycat" approach they described?', back: 'Take a model that works in the US, Europe or China, bring it to a new market early and execute well (like Rocket Internet with Lazada).' },
+      { id: 'c-s3-13', front: 'Why might Malaysia be a good base for a startup?', back: 'Costs are about three times lower, it has about 35 million people, and it opens the way to Indonesia.' },
+      { id: 'c-s3-14', front: 'What does their current AI platform do?', back: 'Turns one ad into thousands of versions with different prices, languages and markets, so a handful of people can do what once took a big studio.' },
+      { id: 'c-s3-15', front: 'What is the easiest way into a popular AI company in Singapore?', back: 'A referral from someone who remembers you. Public job posts can get hundreds of applications in the first hour.' }
+    ],
+    game: {
+      trues: [],
+      fakes: [
+        { id: 'fk-s3-01', text: 'Speakers get only about 10% of the attention at an event.' },
+        { id: 'fk-s3-02', text: 'The best time to meet a speaker is to line up the second they finish talking.' },
+        { id: 'fk-s3-03', text: 'They were hired at Microsoft because their forecast was exactly right.' },
+        { id: 'fk-s3-04', text: 'They came to Singapore planning to stay 15 years.' },
+        { id: 'fk-s3-05', text: 'Big corporations usually pay startups within a week.' },
+        { id: 'fk-s3-06', text: 'Selling a $50,000 project takes far more paperwork than selling a $5,000 one.' },
+        { id: 'fk-s3-07', text: 'They said Dubai is the best city in the region to build a career.' },
+        { id: 'fk-s3-08', text: 'Their recommended networking book is "Never Lunch Alone".' }
+      ],
+      best: 0
+    },
+    createdAt: 1796342400000,
+    updatedAt: 1796342400000
   }
 ];
